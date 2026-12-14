@@ -260,3 +260,12 @@ After solving this problem, you will understand:
 - **Platform:** LeetCode
 - **Problem Number:** 3
 - **Difficulty:** Medium
+
+## Implementations in Python, C, and C++
+
+| Approach | Python | C | C++ |
+|---|---|---|---|
+| Sliding window with a set | `main1.py` | `main1.c` | `main1.cpp` |
+| Brute force with a set | `main2.py` | `main2.c` | `main2.cpp` |
+
+The C implementations return the length as an `int`; the C++ implementations expose `Solution.lengthOfLongestSubstring(string)`. The C versions use byte-oriented character tracking, matching the usual ASCII-oriented LeetCode input.

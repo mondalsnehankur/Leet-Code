@@ -164,3 +164,11 @@ The optimal solution uses **binary search** on the smaller array to partition bo
 ## 📄 License
 
 This project is open-source and intended for educational and learning purposes.
+
+## Implementations in Python, C, and C++
+
+- `main.py` — original Python implementation.
+- `main.c` — C function `findMedianSortedArrays(nums1, nums1Size, nums2, nums2Size)`.
+- `main.cpp` — C++ / LeetCode `Solution.findMedianSortedArrays`.
+
+All three implementations preserve the existing merge-and-sort approach, with **O((m+n) log(m+n))** time and **O(m+n)** auxiliary space. The C function returns `0.0` for two empty arrays; the original LeetCode constraints normally provide at least one element.

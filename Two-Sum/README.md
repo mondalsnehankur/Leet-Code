@@ -161,3 +161,12 @@ After solving this problem, you will understand:
 
 > **Platform:** LeetCode  
 > **Difficulty:** Easy
+
+## Implementations in Python, C, and C++
+
+| Approach | Python | C | C++ |
+|---|---|---|---|
+| Brute force | `main1.py` | `main1.c` | `main1.cpp` |
+| One-pass hash lookup | `main2.py` | `main2.c` | `main2.cpp` |
+
+The C functions use the LeetCode-style signature `twoSum(..., int* returnSize)` and return a dynamically allocated two-element index array; the caller must `free()` it. The C++ versions return `vector<int>`. The hash-based implementations assume the problem's stated exactly-one-solution constraint.

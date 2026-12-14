@@ -433,3 +433,16 @@ After solving this problem, you will understand:
 * **Platform:** LeetCode
 * **Problem Number:** 5
 * **Difficulty:** Medium
+
+## Implementations in Python, C, and C++
+
+Each algorithm has a matching source file in all three languages. The original Python files are retained.
+
+| Approach | Python | C | C++ |
+|---|---|---|---|
+| Brute force | `brute-force.py` | `brute-force.c` | `brute-force.cpp` |
+| Dynamic programming | `dynamic-programming.py` | `dynamic-programming.c` | `dynamic-programming.cpp` |
+| Expand around center | `expand-around-center.py` | `expand-around-center.c` | `expand-around-center.cpp` |
+| Manacher's algorithm | `menachers-algo.py` | `menachers-algo.c` | `menachers-algo.cpp` |
+
+C functions return a newly allocated, null-terminated string; the caller must `free()` it. C++ implementations expose `Solution.longestPalindrome(string)`. The algorithms and their asymptotic trade-offs are unchanged.

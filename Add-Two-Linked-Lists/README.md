@@ -288,3 +288,13 @@ After solving this problem, you will understand:
 **LeetCode**
 
 **Difficulty:** Medium
+
+## Implementations
+
+This directory contains equivalent implementations of the same digit-by-digit linked-list addition algorithm:
+
+- `main.py` — Python / LeetCode `Solution.addTwoNumbers`
+- `main.c` — C function `addTwoNumbers`; uses the `struct ListNode` definition in the file and dynamically allocates result nodes. The caller owns and must free the returned list.
+- `main.cpp` — C++ / LeetCode `Solution.addTwoNumbers`
+
+The C and C++ versions preserve the input-list order and continue while either list has nodes or a carry remains.

@@ -354,3 +354,11 @@ This avoids converting the integer into a string and provides an **O(1) auxiliar
 ## 📄 License
 
 This solution is part of my Data Structures and Algorithms / LeetCode practice and is intended for educational purposes.
+
+## Implementations in Python, C, and C++
+
+- `reversed_integer.py` — original Python implementation.
+- `reversed_integer.c` — C function `reverse(int x)`.
+- `reversed_integer.cpp` — C++ / LeetCode `Solution.reverse(int x)`.
+
+The C and C++ versions check overflow before multiplying by ten, so the operation itself cannot overflow a signed 32-bit integer. As in the Python solution, an overflowed reversal returns `0`.

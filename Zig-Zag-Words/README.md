@@ -196,3 +196,11 @@ Instead of explicitly constructing the zigzag matrix, the solution stores charac
 ## 📄 License
 
 This project is open-source and intended for educational and learning purposes.
+
+## Implementations in Python, C, and C++
+
+- `zig-zag-print.py` — original Python implementation.
+- `zig-zag-print.c` — C function `convert(char* s, int numRows)`, returning a newly allocated string that the caller must `free()`.
+- `zig-zag-print.cpp` — C++ / LeetCode `Solution.convert(string, int)`.
+
+The C++ version simulates row traversal; the C version uses the equivalent row-cycle indexing strategy. Both produce the same row-by-row zigzag conversion.
